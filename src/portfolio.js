@@ -326,6 +326,18 @@ const achievementSection = {
 
   achievementsCards: [
     {
+      title: "Anthropic Claude Associate Foundation",
+      subtitle: "My latest cloud certification, demonstrating foundational knowledge of Anthropic's Claude AI models and their capabilities.",
+      image: require("./assets/images/claude-certified-associate.jpg"),
+      imageAlt: "Claude Badge",
+      footerLink: [
+        {
+          name: "Certification",
+          url: "https://www.credly.com/badges/6bc875e3-75d2-4ca3-9e86-90f6b4342c93/public_url"
+        }
+      ]
+    },
+    {
       title: "AWS Certified Solutions Architect - Associate",
       subtitle:
         "My 1st cloud global certification, which gives me knowledge and skills in deploying, managing, and operating workloads on AWS as well as implementing security controls and compliance requirements.",
