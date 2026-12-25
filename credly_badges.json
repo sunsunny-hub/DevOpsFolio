@@ -1,5 +1,20 @@
 [
   {
+    "id": "6bc875e3-75d2-4ca3-9e86-90f6b4342c93",
+    "title": "Claude Certified Associate - Foundations",
+    "subtitle": "The Claude Certified Associate – Foundations credential is designed for client-facing and delivery practitioners. Earners can apply Claude to everyday business tasks, evaluate and refine its output, select the right products and models, and use Claude responsibly.",
+    "image": "https://images.credly.com/images/a6387cbd-5ac1-4894-833a-da2cbc28587e/blob",
+    "imageAlt": "Claude Certified Associate - Foundations",
+    "issuedAt": "2026-12-24",
+    "expiresAt": "2027-12-24",
+    "footerLink": [
+      {
+        "name": "Certification",
+        "url": "https://www.credly.com/badges/6bc875e3-75d2-4ca3-9e86-90f6b4342c93/public_url"
+      }
+    ]
+  },
+  {
     "id": "25aac7c5-872a-45b6-be77-ee314bf21844",
     "title": "Hands On Essentials - Data Lake",
     "subtitle": "This Hands On Workshop covers tools and techniques for accessing and analyzing non-loaded data (aka data in a Data Lake). It also covers tools and techniques for making use of Unstructured Data (images in particular). Finally, it provides hands on experience with two GeoSpatial Data Types (GeoJSON and WKT) including the use of several Snowflake GeoSpatial Functions and the writing of a User Defined Function that leverages existing GeoSpatial functions.",
