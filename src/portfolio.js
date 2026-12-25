@@ -319,7 +319,7 @@ const achievementSection = {
   title: emoji("Achievements And Certifications 🏆 "),
   subtitle:
     "Achievements, Certifications and Some Cool Stuff that I have done !",
-  autoFetchCredly: true, // Set to true to automatically sync public badges from Credly
+  autoFetchCredly: false, // Set to false to disable automatic sync
   credlyUsername: "suraj-singh-thakur.ffce67ef", // Your Credly profile handle
   autoFetchMsLearn: true, // Set to true to automatically sync Microsoft Learn achievements
   msLearnUsername: "surajsingh-5992", // Your Microsoft Learn username
