@@ -39,6 +39,18 @@ export const portfolioData = {
 
   certifications: [
     {
+      id: "claude-foundations",
+      title: "Anthropic Claude Certified Associate - Foundations",
+      level: "Associate",
+      issuer: "Anthropic",
+      badgeImg: "images/claude-certified-associate.jpg",
+      verifyUrl: "https://www.credly.com/badges/6bc875e3-75d2-4ca3-9e86-90f6b4342c93/public_url",
+      description: "Validation of foundational knowledge of Anthropic's Claude AI models, capabilities, output evaluation, model selection, and responsible AI deployment.",
+      skills: ["Anthropic Claude", "AI Foundations", "Prompt Engineering", "Responsible AI"],
+      accentColor: "#d97706",
+      status: "Active & Online Verifiable"
+    },
+    {
       id: "aws-saa",
       title: "AWS Certified Solutions Architect",
       level: "Associate",
